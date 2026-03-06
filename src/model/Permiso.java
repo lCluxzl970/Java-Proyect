@@ -1,0 +1,11 @@
+package model;
+
+public enum Permiso {
+
+    VER_DASHBOARD,
+    REGISTRAR_INGRESO,
+    REGISTRAR_GASTO,
+    VER_HISTORIAL,
+    GESTIONAR_INVENTARIO,
+    VER_INVENTARIO
+}
